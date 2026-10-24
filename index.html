@@ -341,7 +341,7 @@
       <div class="booking-intro reveal">
         <div class="section-tag">Book a demo or event</div>
         <h2>Tell Marc about<br><em>your occasion.</em></h2>
-        <p>Marc reviews every inquiry personally and responds within 48 hours. <strong>No automated replies.</strong> If there's a genuine fit, you'll hear directly from him.</p>
+        <p>Marc reads every inquiry personally and replies as soon as he can, usually within a few days. <strong>No automated replies.</strong> If there's a genuine fit, you'll hear directly from him.</p>
       </div>
       <form id="booking-form" class="reveal" onsubmit="handleSubmit(event)">
         <div class="form-grid">
@@ -384,14 +384,14 @@
             <textarea id="message" name="message" placeholder="What are you planning? What would you want Marc to bring to it?" required></textarea>
           </div>
         </div>
-        <p class="form-note">Marc reads every inquiry. Expect a personal response within 48 hours.</p>
+        <p class="form-note">Sending opens your email app with your inquiry filled in. Press Send there to reach Marc.</p>
         <button type="submit" class="form-submit">
           Send inquiry
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
       </form>
       <div id="form-success">
-        <p><strong>Inquiry received — thank you.</strong> Marc will be back in touch within 48 hours.</p>
+        <p><strong>Almost there.</strong> Your email app should now be open with your inquiry filled in. Press Send to reach Marc. If nothing opened, email <a href="mailto:marc@marcbuen.com" style="color:inherit">marc@marcbuen.com</a> directly.</p>
       </div>
     </div>
   </section>
@@ -431,7 +431,10 @@
       const form = document.getElementById('booking-form');
       const success = document.getElementById('form-success');
       const data = new FormData(form);
-      const mailto = `mailto:marc@marcbuen.com?subject=Booking Inquiry — ${data.get('type')}&body=Name: ${data.get('name')}%0AEmail: ${data.get('email')}%0AOrganisation: ${data.get('org')}%0AType: ${data.get('type')}%0ADate: ${data.get('date')}%0ALocation: ${data.get('location')}%0A%0AMessage:%0A${data.get('message')}`;
+      const f = k => encodeURIComponent(data.get(k) || '');
+      const subject = encodeURIComponent('Booking Inquiry — ' + (data.get('type') || ''));
+      const body = `Name: ${f('name')}%0AEmail: ${f('email')}%0AOrganisation: ${f('org')}%0AType: ${f('type')}%0ADate: ${f('date')}%0ALocation: ${f('location')}%0A%0AMessage:%0A${f('message')}`;
+      const mailto = `mailto:marc@marcbuen.com?subject=${subject}&body=${body}`;
       window.location.href = mailto;
       form.style.display = 'none';
       success.style.display = 'block';

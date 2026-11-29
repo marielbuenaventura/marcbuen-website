@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "marcbuenaventura.com" }],
+      "destination": "https://marcbuen.com/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.marcbuenaventura.com" }],
+      "destination": "https://marcbuen.com/:path*",
+      "statusCode": 301
+    }
+  ]
+}

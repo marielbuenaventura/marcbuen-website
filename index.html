@@ -75,6 +75,8 @@
     .about-section { padding: 120px 52px; max-width: 980px; margin: 0 auto; }
     .about-section p { font-size: 17px; font-weight: 300; line-height: 1.82; color: var(--mist); margin-bottom: 20px; }
     .about-section strong { color: var(--cream); font-weight: 400; }
+    .about-section a.about-link { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold-dim); transition: border-color 0.2s; }
+    .about-section a.about-link:hover { border-color: var(--gold); }
     .pull-quote { border-left: 2px solid var(--gold); padding: 22px 28px; margin: 36px 0; background: rgba(212,165,116,0.05); }
     .pull-quote p { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 300; font-style: italic; color: var(--cream); line-height: 1.5; margin: 0; }
 
@@ -143,9 +145,10 @@
 
     /* ECOSYSTEM */
     .ecosystem-section { padding: 56px 52px; border-top: 1px solid var(--gold-dim); }
-    .ecosystem-inner { max-width: 880px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
-    .ecosystem-label { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mist); }
-    .ecosystem-links { display: flex; gap: 32px; flex-wrap: wrap; }
+    .ecosystem-inner { max-width: 880px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .ecosystem-group { display: flex; flex-direction: column; gap: 14px; }
+    .ecosystem-label { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+    .ecosystem-links { display: flex; flex-direction: column; gap: 10px; }
     .ecosystem-link { font-size: 13px; color: var(--mist); text-decoration: none; transition: color 0.2s; }
     .ecosystem-link:hover { color: var(--gold); }
 
@@ -175,7 +178,7 @@
       .form-grid { grid-template-columns: 1fr; }
       .form-field.full { grid-column: 1; }
       .ecosystem-section { padding: 40px 24px; }
-      .ecosystem-inner { flex-direction: column; align-items: flex-start; }
+      .ecosystem-inner { grid-template-columns: 1fr; gap: 28px; }
       footer { flex-direction: column; gap: 16px; text-align: center; padding: 36px 24px; }
     }
   </style>
@@ -226,6 +229,7 @@
       <p>"Food is not just nourishment. It is the most honest way I know how to tell you where I come from and why it matters."</p>
     </div>
     <p class="reveal">In 2025, after closing both iSLAS locations, Marc began writing <em>Finding Islas</em> — a chef's account of food, identity, family, and finding a more honest and sustainable way to cook for others. He is now available for a select number of demos, media engagements, and collaborative events each season.</p>
+    <p class="reveal">Marc is also the chef and first tester behind <a href="https://islastech.tech" class="about-link">Islas Tech</a>, the free costing and quote tools for food creators, and <a href="https://islasmarket.com" class="about-link">Islas Market</a>.</p>
   </section>
 
   <!-- WORK -->
@@ -399,11 +403,25 @@
   <!-- ECOSYSTEM -->
   <section class="ecosystem-section">
     <div class="ecosystem-inner">
-      <div class="ecosystem-label">Part of the Islas ecosystem</div>
-      <div class="ecosystem-links">
-        <a href="https://islasto.com" class="ecosystem-link">The Islas Hospitality Group</a>
-        <a href="https://islastech.tech" class="ecosystem-link">Islas Tech</a>
-        <a href="https://marielbuenaventura.com" class="ecosystem-link">Mariel Buenaventura</a>
+      <div class="ecosystem-group">
+        <div class="ecosystem-label">Islas Tech</div>
+        <div class="ecosystem-links">
+          <a href="https://islastech.tech" class="ecosystem-link">Islas Tech</a>
+          <a href="https://islasmarket.com" class="ecosystem-link">Islas Market</a>
+        </div>
+      </div>
+      <div class="ecosystem-group">
+        <div class="ecosystem-label">Our heritage</div>
+        <div class="ecosystem-links">
+          <a href="https://islasto.com" class="ecosystem-link">Islas Hospitality Group</a>
+          <a href="https://www.instagram.com/islasto/" class="ecosystem-link">Instagram @islasto</a>
+        </div>
+      </div>
+      <div class="ecosystem-group">
+        <div class="ecosystem-label">The people</div>
+        <div class="ecosystem-links">
+          <a href="https://marielbuenaventura.com" class="ecosystem-link">Mariel Buenaventura, Founder, Islas Tech</a>
+        </div>
       </div>
     </div>
   </section>

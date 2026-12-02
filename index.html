@@ -21,7 +21,7 @@
       --mist-dim: rgba(168,152,120,0.4);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
     body { font-family: 'DM Sans', sans-serif; background: var(--ink); color: var(--cream); overflow-x: hidden; }
     body::after {
       content: ''; position: fixed; inset: 0;
@@ -145,7 +145,7 @@
 
     /* ECOSYSTEM */
     .ecosystem-section { padding: 56px 52px; border-top: 1px solid var(--gold-dim); }
-    .ecosystem-inner { max-width: 880px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .ecosystem-inner { max-width: 880px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
     .ecosystem-group { display: flex; flex-direction: column; gap: 14px; }
     .ecosystem-label { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
     .ecosystem-links { display: flex; flex-direction: column; gap: 10px; }
@@ -183,10 +183,10 @@
     }
   </style>
 </head>
-<body>
+<body id="top">
 
   <nav id="nav">
-    <a href="#" class="nav-logo">CHEF MARC<span>.</span></a>
+    <a href="#top" class="nav-logo">CHEF MARC<span>.</span></a>
     <div class="nav-links">
       <a href="#about" class="nav-link">About</a>
       <a href="#work" class="nav-link">Work</a>
@@ -229,7 +229,7 @@
       <p>"Food is not just nourishment. It is the most honest way I know how to tell you where I come from and why it matters."</p>
     </div>
     <p class="reveal">In 2025, after closing both iSLAS locations, Marc began writing <em>Finding Islas</em> — a chef's account of food, identity, family, and finding a more honest and sustainable way to cook for others. He is now available for a select number of demos, media engagements, and collaborative events each season.</p>
-    <p class="reveal">Marc is also the chef and first tester behind <a href="https://islastech.tech" class="about-link">Islas Tech</a>, the free costing and quote tools for food creators, and <a href="https://islasmarket.com" class="about-link">Islas Market</a>.</p>
+    <p class="reveal">Marc is also the chef and first tester behind <a href="https://islastech.tech/app" class="about-link">the Islas Tech app</a>, a simple phone app that shows small food businesses what each dish really costs. <a href="https://islasmarket.com" class="about-link">Islas Market</a> brings food creators to the right markets, sponsors and suppliers.</p>
   </section>
 
   <!-- WORK -->
@@ -247,7 +247,7 @@
         <div class="work-card reveal">
           <div class="work-tag">Dining</div>
           <h3>Storytelling dinners</h3>
-          <p>Intimate multi-course dinners where each dish carries a narrative. Private events, brand experiences, and cultural programming. <strong>Coming soon with The Islas Hospitality Group</strong>. Join the list at <a href="https://islasto.com" style="color:var(--gold);text-decoration:none;">islasto.com</a> to hear first.</p>
+          <p>Intimate multi-course dinners where each dish carries a narrative. Private events, brand experiences, and cultural programming. <strong>Coming soon with The Islas Hospitality Group</strong>. Ask Marc using the form below.</p>
         </div>
         <div class="work-card reveal">
           <div class="work-tag">Media &amp; brand</div>
@@ -314,27 +314,27 @@
     <div class="media-grid">
       <div class="media-card reveal">
         <div class="media-source">BlogTO</div>
-        <div class="title">Among Toronto's best Filipino restaurants</div>
+        <div class="title">Listed among the best Filipino restaurants in Toronto</div>
       </div>
       <div class="media-card reveal">
         <div class="media-source">Foodism</div>
-        <div class="title">Immigrant founder story — building iSLAS from zero</div>
+        <div class="title">Venue profile of iSLAS Filipino BBQ &amp; Bar · 2021</div>
       </div>
       <div class="media-card reveal">
         <div class="media-source">Toronto Life</div>
-        <div class="title">Among ten of Canada's top chefs — charity dinner</div>
+        <div class="title">One of ten of Canada's top chefs at the Taste of Unity charity dinner · 2025</div>
       </div>
       <div class="media-card reveal">
         <div class="media-source">Philippine Consulate</div>
-        <div class="title">Filipino Restaurant Month recognition 2022 &amp; 2025</div>
+        <div class="title">Filipino Restaurant Month features · 2022 &amp; 2023</div>
       </div>
       <div class="media-card reveal">
         <div class="media-source">NOW Toronto</div>
-        <div class="title">"We all unite as one" community dinner feature</div>
+        <div class="title">"We all unite as one": Filipino chefs' charity dinner at iSLAS · 2025</div>
       </div>
       <div class="media-card reveal">
         <div class="media-source">Canada Takeout</div>
-        <div class="title">GTA high school culinary demonstrations · 2023</div>
+        <div class="title">First-generation Filipino chefs leading the charge, incl. Marc's GTA high school demos · 2023</div>
       </div>
     </div>
   </section>
@@ -343,7 +343,6 @@
   <section class="booking-section" id="booking">
     <div class="booking-inner">
       <div class="booking-intro reveal">
-        <div class="section-tag">Book a demo or event</div>
         <h2>Tell Marc about<br><em>your occasion.</em></h2>
         <p>Marc reads every inquiry personally and replies as soon as he can, usually within a few days. <strong>No automated replies.</strong> If there's a genuine fit, you'll hear directly from him.</p>
       </div>
@@ -408,13 +407,6 @@
         <div class="ecosystem-links">
           <a href="https://islastech.tech" class="ecosystem-link">Islas Tech</a>
           <a href="https://islasmarket.com" class="ecosystem-link">Islas Market</a>
-        </div>
-      </div>
-      <div class="ecosystem-group">
-        <div class="ecosystem-label">Our heritage</div>
-        <div class="ecosystem-links">
-          <a href="https://islasto.com" class="ecosystem-link">Islas Hospitality Group</a>
-          <a href="https://www.instagram.com/islasto/" class="ecosystem-link">Instagram @islasto</a>
         </div>
       </div>
       <div class="ecosystem-group">
